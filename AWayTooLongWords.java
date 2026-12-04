@@ -12,10 +12,7 @@ class AWayTooLongWords{
             StringBuilder sb=new StringBuilder();
             sb.append(word.charAt(0));
             int count=0;
-            for(int i=1;i<word.length()-1;i++){
-                count++;
-            }
-            sb.append(count+"");
+            sb.append(word.length()-2);
             sb.append(word.charAt(word.length()-1));
             System.out.println(sb.toString());
         }
